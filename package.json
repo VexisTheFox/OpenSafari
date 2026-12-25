@@ -1,0 +1,13 @@
+{
+  "name": "opensafari",
+  "version": "1.1.0",
+  "private": true,
+  "description": "A Safari-style browser for Windows on the WebKit engine",
+  "scripts": {
+    "engine": "set PLAYWRIGHT_BROWSERS_PATH=browser&& playwright-core install webkit",
+    "test": "node check.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

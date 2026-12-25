@@ -1,0 +1,9 @@
+# personal data of the browser: never publish
+/profile/
+# downloaded and built files
+/browser/
+/node_modules/
+/shots/
+/update.log
+# pictures and icons owned by Apple
+/art/
